@@ -71,3 +71,7 @@ Hai vòng rà soát ảnh chụp toàn trang desktop và mobile trên Chrome. V�
 | Desktop | 100 | 100 | 100 | 100 |
 
 Điểm là kết quả đo Lighthouse trong môi trường kiểm thử cục bộ. Lần đo cuối ghi nhận LCP khoảng 1,82 giây mobile và 0,48 giây desktop.
+
+## Cập nhật ảnh theo menu in
+
+Bốn ảnh minh họa của bản đầu đã được thay bằng bộ tám ảnh nail khách hàng gửi. Ảnh viền vàng nằm ở hero và trong gallery. Nền vân đá lấy cảm hứng từ lớp vân trắng, lilac và tím amethyst của menu in, được tạo riêng bằng ImageGen dưới dạng texture trừu tượng. Gallery có hai cột trên mobile, bốn cột trên desktop và ảnh xem lớn giữ nguyên tỉ lệ.

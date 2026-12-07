@@ -17,7 +17,7 @@ Tại thư mục dự án, chạy `python3 -m http.server 8000 --bind 127.0.0.1`
 ### Cập nhật nội dung
 
 - Sửa bảng giá trong mục `#preise` của `index.html`. Giá ghi “ab” là giá từ. Cập nhật địa chỉ hoặc giờ mở cửa đồng thời ở phần đầu trang, liên hệ và JSON-LD.
-- Các ảnh hiện tại là ảnh minh họa. Có thể thay ảnh hero và gallery bằng ảnh được salon cấp quyền sử dụng. Cập nhật các biến thể `srcset`, ảnh chia sẻ, văn bản thay thế và nhãn ảnh khi thay.
+- Hero và gallery dùng ảnh nail do khách hàng gửi. Nền vân đá tím lấy cảm hứng từ menu in. Khi thay ảnh, cập nhật các biến thể `srcset`, ảnh chia sẻ và văn bản thay thế.
 - Bàn giao đối chiếu giá và nghiên cứu trong [DESIGN_RESEARCH.md](DESIGN_RESEARCH.md). Ảnh kiểm thử trang đầy đủ nằm tại [desktop 1440 px](screenshots/desktop.jpg) và [mobile 390 px](screenshots/mobile.jpg).
 
 ### Trước khi mở trang công khai
